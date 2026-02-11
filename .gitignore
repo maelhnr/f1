@@ -1,0 +1,11 @@
+build
+log
+install
+
+# Python optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+frames.gv
+frames.pdf
